@@ -3,6 +3,8 @@ import matplotlib.pyplot as plt
 from kmeans import KMeans
 import pandas as pd
 
+import utils.transport
+import utils.session
 #centroids = [(-5,-5),(5,5),(-2.5,2.5),(2.5,-2.5)]
 #cluster_std = [1,1,1,1]
 
